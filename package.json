@@ -1,7 +1,7 @@
 {
   "name": "ultra",
   "version": "1.0.0",
-  "description": "",
+  "description": "Ultra - A real-time chat application",
   "main": "app.js",
   "type": "module",
   "scripts": {
@@ -13,7 +13,7 @@
     "url": "git+https://github.com/PelumiBG/ultra.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "PelumiBG",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/PelumiBG/ultra/issues"
